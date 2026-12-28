@@ -1,0 +1,3 @@
+:HL["/minigold-workspace/_next/static/chunks/1vtfrn2wwhbp4.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"UPzeOEFxFvBAUTAKTym8K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
