@@ -1,4 +1,4 @@
 :HL["/minigold-workspace/_next/static/chunks/1vtfrn2wwhbp4.css","style"]
 :HL["/minigold-workspace/_next/static/chunks/3dbln9v9odx9d.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"5dKcp75Svxp9ALxB6jIuR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yLfMbh_hMHhvdNU7Te2sH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
